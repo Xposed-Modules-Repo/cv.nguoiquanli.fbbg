@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="res/drawable/app_icon.png" width="112" alt="Facebook Background Playback icon">
+  <img src="https://github.com/nguoiquanli/fbbg/res/drawable/app_icon.png" width="112" alt="Facebook Background Playback icon">
 </p>
 
 <h1 align="center">Facebook Background Playback</h1>
